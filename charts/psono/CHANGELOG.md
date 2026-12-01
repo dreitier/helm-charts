@@ -1,3 +1,9 @@
+## psono [3.4.2](https://github.com/dreitier/helm-charts/compare/psono-3.4.1...psono-3.4.2) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** bump psono/psono-combo-enterprise from 7.5.13-4.9.8-1.10.6 to 7.5.13-4.9.9-1.10.6 in /charts/psono ([#94](https://github.com/dreitier/helm-charts/issues/94)) ([ab3d0b1](https://github.com/dreitier/helm-charts/commit/ab3d0b14776c3d1be9da3914e0b2ecdceab4b04b))
+
 ## psono [3.4.1](https://github.com/dreitier/helm-charts/compare/psono-3.4.0...psono-3.4.1) (2026-11-26)
 
 ### Bug Fixes
