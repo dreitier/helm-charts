@@ -1,3 +1,9 @@
+## psono [3.4.4](https://github.com/dreitier/helm-charts/compare/psono-3.4.3...psono-3.4.4) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** update psono/psono-combo-enterprise docker tag to v7.5.15 ([#100](https://github.com/dreitier/helm-charts/issues/100)) ([b184d56](https://github.com/dreitier/helm-charts/commit/b184d56d21b6988cea8b46ad5ad561944cd37786))
+
 ## psono [3.4.3](https://github.com/dreitier/helm-charts/compare/psono-3.4.2...psono-3.4.3) (2026-12-03)
 
 ### Bug Fixes
