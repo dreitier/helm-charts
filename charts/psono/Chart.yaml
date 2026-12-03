@@ -12,7 +12,7 @@ annotations:
 dependencies:
   # bundled PostgreSQL for local testing (official postgres image)
   - name: "postgres"
-    version: "1.6.8"
+    version: "1.6.10"
     repository: "https://groundhog2k.github.io/helm-charts/"
     condition: server.db.bundled
 maintainers:

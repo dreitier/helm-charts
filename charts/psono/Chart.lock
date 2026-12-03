@@ -1,6 +1,6 @@
 dependencies:
 - name: postgres
   repository: https://groundhog2k.github.io/helm-charts/
-  version: 1.6.8
-digest: sha256:b2753f1753d53479bc0d548bf55ef7f13f440a470e2f846bb01ca82d78a9d151
-generated: "2026-10-20T15:13:29.384819645+02:00"
+  version: 1.6.10
+digest: sha256:d17016260cbeb752d48fcda085d47c9b54b19960298ff8b808ac6c564dee3ea8
+generated: "2026-12-03T10:41:31.904024628Z"
