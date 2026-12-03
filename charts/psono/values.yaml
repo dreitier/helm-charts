@@ -346,4 +346,4 @@ postgres:
 compliance:
   securityReport:
     enabled: true
-    interval: 2592000  # seconds
+    interval: 2592000 # seconds
