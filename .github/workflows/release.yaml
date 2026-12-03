@@ -33,7 +33,7 @@ jobs:
       - name: Version charts
         id: version
         # v1.4.0 is the first release with @semantic-release/exec (prepareCmd in .releaserc.json)
-        uses: dreitier/shared-ci-components/multi-semantic-release@58a8cb9e21175302f10c5254d74e55c9af22485e  # v1.4.0
+        uses: dreitier/shared-ci-components/multi-semantic-release@58a8cb9e21175302f10c5254d74e55c9af22485e # v1.4.0
         with:
           app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
           app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
@@ -41,7 +41,7 @@ jobs:
       # cr index pushes to gh-pages with the app token (persisted by the checkout below)
       - name: Create GitHub App token
         id: app
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc  # v3.4.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
