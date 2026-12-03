@@ -1,3 +1,9 @@
+## psono [3.4.3](https://github.com/dreitier/helm-charts/compare/psono-3.4.2...psono-3.4.3) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** update helm release postgres to v1.6.10 ([#99](https://github.com/dreitier/helm-charts/issues/99)) ([156f4eb](https://github.com/dreitier/helm-charts/commit/156f4ebe99e02fafac0ae0bba46ee92d000758d9))
+
 ## psono [3.4.2](https://github.com/dreitier/helm-charts/compare/psono-3.4.1...psono-3.4.2) (2026-12-01)
 
 ### Bug Fixes
