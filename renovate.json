@@ -21,6 +21,20 @@
         "dreitier/postfix"
       ],
       "enabled": false
+    },
+    {
+      "description": "PostgreSQL images of the psono chart (db check, bundled test database) stay on their major: a new major needs a data migration on the user's side – raise it by hand as a breaking change of the chart",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "postgres",
+        "docker.io/library/postgres"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
     }
   ]
 }
