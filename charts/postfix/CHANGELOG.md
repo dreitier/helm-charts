@@ -1,3 +1,9 @@
+## postfix [2.0.3](https://github.com/dreitier/helm-charts/compare/postfix-2.0.2...postfix-2.0.3) (2026-12-05)
+
+### Bug Fixes
+
+* **postfix:** update postfix image to 1.0.3 ([#115](https://github.com/dreitier/helm-charts/issues/115)) ([b69819e](https://github.com/dreitier/helm-charts/commit/b69819e980d2f0197d8f686902031117a8f5bc35))
+
 ## postfix [2.0.2](https://github.com/dreitier/helm-charts/compare/postfix-2.0.1...postfix-2.0.2) (2026-12-03)
 
 ### Bug Fixes
