@@ -1,3 +1,9 @@
+## psono [3.4.5](https://github.com/dreitier/helm-charts/compare/psono-3.4.4...psono-3.4.5) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update psono/psono-fileserver docker tag to v7.0.34 ([#129](https://github.com/dreitier/helm-charts/issues/129)) ([4e11ea2](https://github.com/dreitier/helm-charts/commit/4e11ea26e60ded985c2df5710760131f5676b0df))
+
 ## psono [3.4.4](https://github.com/dreitier/helm-charts/compare/psono-3.4.3...psono-3.4.4) (2026-12-03)
 
 ### Bug Fixes
