@@ -1866,6 +1866,27 @@ entries:
       dreitier.com/app-version-from: .server.image.tag
     apiVersion: v2
     appVersion: 7.5.15-4.9.9-1.10.6
+    created: "2026-12-19T12:09:49.907295727Z"
+    dependencies:
+    - condition: server.db.bundled
+      name: postgres
+      repository: https://groundhog2k.github.io/helm-charts/
+      version: 1.6.10
+    description: A Helm chart for psono password manager
+    digest: da3b7af9f61c73ddf50adb4e9cd6c717ce7c10f1e6a1227af1303ba239ed2bed
+    kubeVersion: '>=1.21.0-0'
+    maintainers:
+    - email: tho@dreitier.com
+      name: Thomas Höll
+    name: psono
+    type: application
+    urls:
+    - https://github.com/dreitier/helm-charts/releases/download/psono-3.4.5/psono-3.4.5.tgz
+    version: 3.4.5
+  - annotations:
+      dreitier.com/app-version-from: .server.image.tag
+    apiVersion: v2
+    appVersion: 7.5.15-4.9.9-1.10.6
     created: "2026-12-03T10:45:53.242421073Z"
     dependencies:
     - condition: server.db.bundled
@@ -2402,4 +2423,4 @@ entries:
     urls:
     - https://github.com/dreitier/helm-charts/releases/download/silencer-1.0.3/silencer-1.0.3.tgz
     version: 1.0.3
-generated: "2026-12-17T11:24:46.032510788Z"
+generated: "2026-12-19T12:09:49.907499655Z"
