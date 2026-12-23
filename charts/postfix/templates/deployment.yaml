@@ -57,15 +57,19 @@ spec:
             - name: smtp
               containerPort: 25
               protocol: TCP
+          # Not tcpSocket: Postfix logs three lines for every connection, among them "NOQUEUE: lost connection after
+          # CONNECT". "postfix status" logs a line per call as well, this check logs nothing.
           readinessProbe:
-            tcpSocket:
-              port: smtp
+            exec:
+              command: ["sh", "-c", "netstat -ltn 2>/dev/null | grep -q ':25 '"]
             periodSeconds: 10
+            timeoutSeconds: 5
           livenessProbe:
-            tcpSocket:
-              port: smtp
+            exec:
+              command: ["sh", "-c", "netstat -ltn 2>/dev/null | grep -q ':25 '"]
             initialDelaySeconds: 10
             periodSeconds: 30
+            timeoutSeconds: 5
           {{- if $passwordSecret }}
           volumeMounts:
             - name: relay-password

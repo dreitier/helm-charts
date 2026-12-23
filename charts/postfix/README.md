@@ -76,6 +76,7 @@ is replaced.
   HorizontalPodAutoscaler used the API version `autoscaling/v2beta1` removed in Kubernetes 1.25.
 - The password is mounted as a file; existing Secrets keep working (key configurable with
   `secret.existingSecretKey`).
-- TCP readiness/liveness probes on port 25.
+- Readiness/liveness probes: port 25 must be listening. Up to chart 2.0.3 they were TCP probes, and Postfix logged
+  each one as `NOQUEUE: lost connection after CONNECT`.
 - Image 1.x: logs on stdout only, Postfix in the foreground, see the
   [postfix-docker changelog](https://github.com/dreitier/postfix-docker/blob/main/CHANGELOG.md).
