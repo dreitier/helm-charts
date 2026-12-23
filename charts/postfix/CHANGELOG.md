@@ -1,3 +1,9 @@
+## postfix [2.0.4](https://github.com/dreitier/helm-charts/compare/postfix-2.0.3...postfix-2.0.4) (2026-12-23)
+
+### Bug Fixes
+
+* **postfix:** probe the SMTP port without connecting to it ([#136](https://github.com/dreitier/helm-charts/issues/136)) ([ec083a1](https://github.com/dreitier/helm-charts/commit/ec083a1c954dfe4da2dc2c9b03f2f2c0ce67c4ca))
+
 ## postfix [2.0.3](https://github.com/dreitier/helm-charts/compare/postfix-2.0.2...postfix-2.0.3) (2026-12-05)
 
 ### Bug Fixes
