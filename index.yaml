@@ -1768,6 +1768,28 @@ entries:
   postfix:
   - apiVersion: v2
     appVersion: 1.0.3
+    created: "2026-12-23T06:44:13.343354779Z"
+    description: Postfix SMTP relay that forwards mail from the cluster to an upstream
+      SMTP server with TLS and SASL
+    digest: 8b840a12e6acdbed3f778c6e4ebf6befb0a22b9acb90c1871c46a4e6eb98fabd
+    home: https://github.com/dreitier/postfix-docker
+    keywords:
+    - postfix
+    - smtp
+    - smtp-relay
+    - mail
+    maintainers:
+    - email: hello@dreitier.com
+      name: dreitier GmbH
+    - email: tho@dreitier.com
+      name: Thomas Höll
+    name: postfix
+    type: application
+    urls:
+    - https://github.com/dreitier/helm-charts/releases/download/postfix-2.0.4/postfix-2.0.4.tgz
+    version: 2.0.4
+  - apiVersion: v2
+    appVersion: 1.0.3
     created: "2026-12-05T10:49:14.998136114Z"
     description: Postfix SMTP relay that forwards mail from the cluster to an upstream
       SMTP server with TLS and SASL
@@ -2525,4 +2547,4 @@ entries:
     urls:
     - https://github.com/dreitier/helm-charts/releases/download/silencer-1.0.3/silencer-1.0.3.tgz
     version: 1.0.3
-generated: "2026-12-22T19:20:59.621511935Z"
+generated: "2026-12-23T06:44:13.343499775Z"
