@@ -2,6 +2,33 @@ apiVersion: v1
 entries:
   backmon:
   - apiVersion: v2
+    appVersion: 6.4.8
+    created: "2026-12-27T08:31:51.930757176Z"
+    description: Monitoring of backup files in filesystems and object storages
+    digest: 600a9d11751cb41370fca847bb8b61793cefe9390441877c7587ff09b4930f0d
+    home: https://github.com/dreitier/backmon
+    keywords:
+    - s3
+    - minio
+    - monitoring
+    - backup
+    - prometheus
+    - grafana
+    - objectstorage
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - email: hello@dreitier.com
+      name: dreitier GmbH
+      url: dreitier.com
+    - email: tho@dreitier.com
+      name: Thomas Höll
+      url: dreitier.com
+    name: backmon
+    type: application
+    urls:
+    - https://github.com/dreitier/helm-charts/releases/download/backmon-5.5.8/backmon-5.5.8.tgz
+    version: 5.5.8
+  - apiVersion: v2
     appVersion: 6.4.7
     created: "2026-12-22T19:20:59.621358152Z"
     description: Monitoring of backup files in filesystems and object storages
@@ -2547,4 +2574,4 @@ entries:
     urls:
     - https://github.com/dreitier/helm-charts/releases/download/silencer-1.0.3/silencer-1.0.3.tgz
     version: 1.0.3
-generated: "2026-12-23T06:44:13.343499775Z"
+generated: "2026-12-27T08:31:51.931179259Z"
