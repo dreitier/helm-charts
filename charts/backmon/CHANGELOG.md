@@ -1,3 +1,9 @@
+## backmon [5.5.9](https://github.com/dreitier/helm-charts/compare/backmon-5.5.8...backmon-5.5.9) (2026-12-28)
+
+### Bug Fixes
+
+* **backmon:** update backmon to 6.4.9 ([#140](https://github.com/dreitier/helm-charts/issues/140)) ([0d9b57d](https://github.com/dreitier/helm-charts/commit/0d9b57d7cb72089cae22bec856ec3a11db2cabfb))
+
 ## backmon [5.5.8](https://github.com/dreitier/helm-charts/compare/backmon-5.5.7...backmon-5.5.8) (2026-12-27)
 
 ### Bug Fixes
